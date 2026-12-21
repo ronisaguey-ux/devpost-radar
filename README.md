@@ -107,16 +107,6 @@ python3 -m unittest discover -s tests -v
 substring trap, the `only the award` headline, the stale students-only panel,
 and the inclusive boundaries of every age band.
 
-## Our stack
-
-Built inside our own agent stack and recommended alongside it:
-
-- [wake-condom](https://github.com/ronisaguey-ux/wake-condom) — delivers a wake into a pinned agent session, budget-checked and quiet-hours aware.
-- [commit-condom](https://github.com/ronisaguey-ux/commit-condom) — the pre-push gate these commits go through: file and line caps, conventional subjects, secret scan.
-
-This project still runs standalone, but outside that stack you re-wire delivery, model fallback
-and the commit gate yourself.
-
 ## Licence
 
 MIT
