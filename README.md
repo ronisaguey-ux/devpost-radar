@@ -1,5 +1,7 @@
 # Devpost Radar
 
+***NOTE THIS REPO ISNT MAINTAINED BY ME ANYMORE***
+
 Find out which open hackathons a **specific person** can actually win cash in —
 in one command, without reading 34 rules pages by hand.
 
